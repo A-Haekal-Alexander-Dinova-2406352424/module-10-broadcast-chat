@@ -44,4 +44,14 @@ In this experiment, I modified the server so each broadcast message includes the
 
 ## Commit and Pull Request Links
 
-The final commit and pull request links will be collected after all experiment pull requests are merged.
+### Commits
+
+- [Experiment 2.1: Original code, and how it run](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/commit/f84c6640246cb9e5fdaf5f59bed447fbdac28a53)
+- [Experiment 2.2: Modifying port](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/commit/cf63a6885f6277978efa2bdcf02c7289108391c8)
+- [Experiment 2.3: Small changes, add IP and Port](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/commit/949ae561a1f7cac0553a8a906bad9ebebee45895)
+
+### Pull Requests
+
+- [PR #1: Experiment 2.1: Original code, and how it run](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/pull/1)
+- [PR #2: Experiment 2.2: Modifying port](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/pull/2)
+- [PR #3: Experiment 2.3: Small changes, add IP and Port](https://github.com/A-Haekal-Alexander-Dinova-2406352424/module-10-broadcast-chat/pull/3)
