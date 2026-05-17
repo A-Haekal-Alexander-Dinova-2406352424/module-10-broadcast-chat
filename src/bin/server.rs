@@ -20,7 +20,7 @@ async fn handle_connection(
                     Some(Ok(message)) => {
                         if let Some(text) = message.as_text() {
                             println!("Received from {addr}: {text}");
-                            bcast_tx.send(text.to_owned())?;
+                            bcast_tx.send(format!("{addr} says: {text}"))?;
                         }
                     }
                     Some(Err(err)) => return Err(Box::new(err) as Box<dyn Error + Send + Sync>),
