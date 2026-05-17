@@ -36,6 +36,12 @@ In this experiment, I changed the websocket port from `2000` to `8080`. The serv
 
 ![Experiment 2.2 port 8080 output](assets/screenshots/experiment-2-2.png)
 
+## Experiment 2.3: Small Changes, Add Information to Client
+
+In this experiment, I modified the server so each broadcast message includes the sender socket address. The changed code is in `src/bin/server.rs` inside `handle_connection`, because that function already receives the `addr: SocketAddr` from `listener.accept()` and handles every incoming websocket message. Instead of broadcasting only the original text, the server now broadcasts `"{addr} says: {text}"`. This is the right place to make the change because the client does not know the TCP peer address that the server assigned to each connection. The client code can stay simple and only display whatever text the server broadcasts. During the test, each client received messages that included `127.0.0.1:<port>`, so the sender IP and port were visible in the terminal output.
+
+![Experiment 2.3 sender information output](assets/screenshots/experiment-2-3.png)
+
 ## Commit and Pull Request Links
 
 The final commit and pull request links will be collected after all experiment pull requests are merged.
