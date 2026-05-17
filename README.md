@@ -30,6 +30,12 @@ In this experiment, I implemented the original broadcast chat structure from Com
 
 ![Experiment 2.1 broadcast chat output](assets/screenshots/experiment-2-1.png)
 
+## Experiment 2.2: Modifying the Websocket Port
+
+In this experiment, I changed the websocket port from `2000` to `8080`. The server-side change is in `src/bin/server.rs`, specifically the `TcpListener::bind("127.0.0.1:8080")` call and the printed server address. The client-side change is in `src/bin/client.rs`, specifically the websocket URI `ws://127.0.0.1:8080` passed to `ClientBuilder::from_uri`. The websocket protocol is defined by the `ws://` URI used by the client and the websocket upgrade performed by `ServerBuilder::new().accept(socket)` on the server. Server and client must use the same host and port because the client opens its websocket connection to that exact endpoint. If only one side is changed, the client will try to connect to a port where no compatible websocket server is listening. After changing both sides, the same one-server and three-client test worked on port `8080`.
+
+![Experiment 2.2 port 8080 output](assets/screenshots/experiment-2-2.png)
+
 ## Commit and Pull Request Links
 
 The final commit and pull request links will be collected after all experiment pull requests are merged.
