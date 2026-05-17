@@ -7,10 +7,10 @@ use tokio_websockets::{ClientBuilder, Message};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn Error + Send + Sync>> {
-    let uri = Uri::from_static("ws://127.0.0.1:2000");
+    let uri = Uri::from_static("ws://127.0.0.1:8080");
     let (mut ws_stream, _) = ClientBuilder::from_uri(uri).connect().await?;
 
-    println!("Haekal Alexander Dinova client connected to ws://127.0.0.1:2000");
+    println!("Haekal Alexander Dinova client connected to ws://127.0.0.1:8080");
     println!("Type a message and press Enter to broadcast it.");
 
     let stdin = tokio::io::stdin();
